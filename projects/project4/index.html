@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guess Game</title>
+    <link rel="stylesheet" href="guess.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="title">
+            <p>Number Guess Game</p>
+        </div>
+
+        <div class="instruction">
+            <p>Try and guess a random number between 1 to 100</p>
+            <p>You have 10 attempts to guess the number right</p>
+        </div>
+
+        <label for="entry" id="input">Guess The Number</label>
+        <input type="text" id="entry">
+        <input type="submit" value="Submit guess" id="sub">
+
+        <div class="output">
+            <div id="prevguesses">Previous guesses: <span class="guesses"></span></div>
+            <div class="remaining">Remaining guesses: <span class="remaining">10</span></div>
+        </div>
+
+        <div class="result"></div>
+    </div>
+
+    <script src="gurss.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai aur code | DOM</title>
+</head>
+
+<body style="background-color: #212121; color: #fff;">
+    <ul class="language">
+        <li>Javascript</li>
+    </ul>
+</body>
+<script>
+    // adding text by use of inner html function
+    function addlang(langname){
+        const li = document.createElement('li');
+        li.innerHTML = `${langname}`
+        document.querySelector('.language').appendChild(li)
+    }
+    addlang("python")
+    addlang("cpp")
+    // innerhtml is not optimize way so we are using the apendchild
+    function addname(lang){
+        const li = document.createElement('li')
+        li.appendChild(document.createTextNode(lang))
+        document.querySelector(".language").appendChild(li)
+    }
+    addname('sahil')
+    // Edit with innerHTML
+    const secondlang = document.querySelector("li:nth-child(2)")
+    console.log(secondlang);
+    secondlang.innerHTML = 'moj'
+    // Edit using replacewith
+    const newli = document.createElement('li')
+    newli.textContent = "typescript"
+    secondlang.replaceWith(newli)
+
+    // Edit with outerHTML
+    const firstlang = document.querySelector('li:first-child')
+    firstlang.outerHTML = '<li>wie ghets es dir sahil</li>'
+    // remove
+    const lastlang = document.querySelector("li:last-child")
+    lastlang.remove()
+</script>
+</html>

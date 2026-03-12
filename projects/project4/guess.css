@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color:grey;
+}
+.title{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    margin: 10px auto 10px;
+    padding: 10px;
+}
+.title  :hover{
+    color: yellow;
+    cursor: pointer;
+}
+.instruction{
+    text-align: center;
+    line-height: 40px;
+    font-size: 18px;
+    margin: 30px;
+    padding: 10px;
+}
+#input{
+    display: block;
+    font-size: 40px;
+    text-align: center;
+    
+}
+#entry{
+    display: block;
+    color: #000;
+        width: 250px;
+        height: 50px;
+        font-size: 30px;
+        border-style: none;
+        margin: 25px auto 25px;
+        border: 5px solid #6c6d6d;
+        text-align: center;
+    
+    
+}
+#sub{
+    display: block;
+    margin: auto;
+    font-size: 30px;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 10px;
+}
+#sub:hover{
+    color:grey;
+    background-color:white;
+    cursor: pointer;
+}
+.output{
+    font-size: 25px;
+    text-align: center;
+    margin: 25px auto 25px;
+    line-height: 40px;
+}
+.result{
+    font-size: 35px;
+    text-align: center;
+
+}
